@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Manrope:wght@200..800&display=swap"); 
+
+@import url("components/container.css"); 
+@import url("components/navbar.css");
+@import url("components/films.css");
+@import url("components/manifesto.css");
+@import url("components/contact.css");
+@import url("components/footer.css");
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  font-family: "Alfa Slab One", serif;
+  text-transform: uppercase;
+  font-size: 35px;
+  color: #FF4DA6;
+  margin: 0;
+}
+
+h2 {
+  font-family: "Manrope", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+p {
+  font-family: "Manrope", sans-serif;
+}
+
+.hero-subtitle {
+  font-family: "Manrope", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 18px;
+  color: white;
+  margin: 0;
+}
+
+section {
+  padding: 80px 0;
+}

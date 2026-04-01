@@ -1,0 +1,75 @@
+.manifesto-section {
+  background-color: black;
+  padding: 60px 0 0px 0;
+}
+
+.manifesto-block {
+  max-width: 600px;
+  margin-bottom: 70px;
+}
+
+.manifesto-block.left {
+  margin-left: 800px;
+  text-align: left;
+}
+
+.manifesto-block.right {
+  margin-left: auto;
+  margin-right: 800px;
+  text-align: right;
+}
+
+.manifesto-block.lower {
+  margin-top: 10px;
+}
+
+.manifesto-block h2 {
+  margin:0;
+  font-family: "Alfa Slab One", serif;
+  font-size: 44px;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.manifesto-block p {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  color: #FF4DA6;
+  letter-spacing: 1px;
+  text-transform: lowercase;
+}
+
+@media (max-width: 768px) {
+
+  .manifesto-section {
+    padding: 100px 0px;
+  }
+
+  .manifesto-block {
+    margin: 0 auto 60px auto;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  /* IMPORTANT → reset les décalages desktop */
+  .manifesto-block.left,
+  .manifesto-block.right {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: center;
+  }
+
+  .manifesto-block.lower {
+    margin-top: 0;
+  }
+
+  .manifesto-block h2 {
+    font-size: 32px;
+  }
+
+  .manifesto-block p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,48 @@
+.footer-section {
+  background-color: white;
+  padding: 40px 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LEFT */
+
+.footer-left h3 {
+  margin: 0;
+  font-family: "Alfa Slab One", serif;
+  font-size: 20px;
+  color: #FF4DA6;
+  text-transform: uppercase;
+}
+
+.footer-left p {
+  margin: 8px 0 0 0;
+  font-family: "Alfa Slab One", serif;
+  font-size: 14px;
+  color: #FF4DA6;
+  text-transform: lowercase;
+}
+
+/* RIGHT */
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-name {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  color: #FF4DA6;
+}
+
+.footer-email {
+  margin: 4px 0 0 0;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  color: #FF4DA6;
+}
